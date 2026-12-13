@@ -2,16 +2,17 @@
 <!-- Guia (EN) do kit Motor primeiro. Fatos do jogo: relato do Wes Roth. Números do kit: medidos em 12/12/2026. -->
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Engine first: AI changes the screen, not the math</title>
-<meta name="description" content="Free kit by INEMA. Ask for the rules and the math first, with a test. Then AI builds the visuals without touching them. 2D and 3D test dashboard and three ready-made prompts.">
+<meta name="description" content="Free kit by ARCKHÉ AI. Ask for the rules and the math first, with a test. Then AI builds the visuals without touching them. 2D and 3D test dashboard and three ready-made prompts.">
 <meta property="og:title" content="Engine first: AI changes the screen, not the math">
-<meta property="og:description" content="Free kit by INEMA. Ask for the rules and the math first, with a test. Then AI builds the visuals without touching them. 2D and 3D test dashboard and three ready-made prompts.">
-<meta property="og:image" content="https://inematds.github.io/motor-primeiro/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/motor-primeiro/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/motor-primeiro/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/motor-primeiro/guia/es/">
+<meta property="og:description" content="Free kit by ARCKHÉ AI. Ask for the rules and the math first, with a test. Then AI builds the visuals without touching them. 2D and 3D test dashboard and three ready-made prompts.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -19,18 +20,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -55,7 +56,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -68,11 +69,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -212,7 +213,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -253,9 +254,7 @@
   <span class="marca">
     <a class="logo" href="#top">⚙️ Engine first</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections">
     <a href="#base">Where it comes from</a><a href="#pedidos">3 prompts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">What we measured</a>
@@ -340,7 +339,7 @@
     <div class="numero"><b>100,000</b><span>drones appeared on the screen in his browser.</span></div>
   </div>
   <p class="analogia"><b>What Wes points out:</b> He started with an existing engine and some artwork. The 100,000 drones aren't controlled one by one. He calls the result a prototype.</p>
-  <p class="sub">Watch the original test in <a href="https://www.youtube.com/watch?v=KuKJjWeTKxw" target="_blank" rel="noopener">Wes Roth's YouTube video</a> (in English). We do not use his code or images. INEMA wrote the kit to try the same steps in the same order with orders from a store.</p>
+  <p class="sub">Watch the original test in <a href="https://www.youtube.com/watch?v=KuKJjWeTKxw" target="_blank" rel="noopener">Wes Roth's YouTube video</a> (in English). We do not use his code or images. ARCKHÉ AI wrote the kit to try the same steps in the same order with orders from a store.</p>
 </div></section>
 
 <!-- ========== HOW IT WORKS ========== -->
@@ -521,7 +520,7 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the prompt</span></button>
     </div>
-<pre id="pedidoTxt">Read the repository at https://github.com/inematds/motor-primeiro (the README, PLAYBOOK.md, and kit/PEDIDOS.md). Explain the Engine first method in simple words. It means building the engine first and adding the visuals later. Wait for my approval before creating anything.
+<pre id="pedidoTxt">Read the repository at https://github.com/linnoff88-dev/arckhe-motor-primeiro (the README, PLAYBOOK.md, and kit/PEDIDOS.md). Explain the Engine first method in simple words. It means building the engine first and adding the visuals later. Wait for my approval before creating anything.
 
 Then ask me one question at a time. What do I want to track (orders, tasks, or a queue)? What are the possible statuses? Which rules must always be followed?
 
@@ -537,8 +536,8 @@ Do not publish anything or send my data to any service.</pre>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
     <div class="bloco"><h3>Just want to try it without installing anything?</h3><p class="mut"><a href="../../kit/">Open the test dashboard</a> and switch between the 2D map and the 3D visuals. You can download a sample spreadsheet there.</p></div>
-    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There is no installer. A few files are all you need, and they open in your browser. You can find them in the <a href="https://github.com/inematds/motor-primeiro" target="_blank" rel="noopener">github.com/inematds/motor-primeiro</a> repository. All three prompts are available in full in <a href="https://github.com/inematds/motor-primeiro/blob/main/kit/PEDIDOS.md" target="_blank" rel="noopener">Three prompts</a> (in Portuguese; your AI can read them).</p></div>
-    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands and tests are in the <a href="https://github.com/inematds/motor-primeiro/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">README</a>. To build it from an empty folder, follow <a href="https://github.com/inematds/motor-primeiro/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a>.</p></div>
+    <div class="bloco"><h3>Where can I download it?</h3><p class="mut">There is no installer. A few files are all you need, and they open in your browser. You can find them in the <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-motor-primeiro</a> repository. All three prompts are available in full in <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro/blob/main/kit/PEDIDOS.md" target="_blank" rel="noopener">Three prompts</a> (in Portuguese; your AI can read them).</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">The commands and tests are in the <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro/blob/main/README.en.md#technical-setup" target="_blank" rel="noopener">README</a>. To build it from an empty folder, follow <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -560,7 +559,7 @@ Do not publish anything or send my data to any service.</pre>
     <div class="numero"><b>7 out of 7</b><span>checks passed, from checking the count to testing a spreadsheet with no status column.</span></div>
     <div class="numero"><b>0 changes</b><span>to the engine after switching from 3D to 2D and back. Its digital fingerprint stayed the same.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">We measured this on 12 December 2026 in Chromium on our computer with an NVIDIA GB10 chip. Results may vary on your computer. The tests are in the <a href="https://github.com/inematds/motor-primeiro/tree/main/kit" target="_blank" rel="noopener">kit repository</a>.</p>
+  <p class="sub" style="font-size:.93rem">We measured this on 12 December 2026 in Chromium on our computer with an NVIDIA GB10 chip. Results may vary on your computer. The tests are in the <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro/tree/main/kit" target="_blank" rel="noopener">kit repository</a>.</p>
 </div></section>
 
 <!-- ========== PERGUNTAS ========== -->
@@ -579,18 +578,18 @@ Do not publish anything or send my data to any service.</pre>
 <!-- ========== CLOSING ========== -->
 <section class="fecho"><div class="wrap">
   <h2>Which of your projects works but still looks bad?</h2>
-  <p>The Engine first kit and all three prompts are free online at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>.</p>
+  <p>The Engine first kit and all three prompts are free online at <a href="https://arckhe" target="_blank" rel="noopener">arckhe</a>.</p>
   <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-  <p class="tresv"><a href="../../kit/">Test dashboard</a><a href="https://github.com/inematds/motor-primeiro/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/inematds/motor-primeiro" target="_blank" rel="noopener">The kit on GitHub</a></p>
+  <p class="tresv"><a href="../../kit/">Test dashboard</a><a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Engine first · a kit from INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/motor-primeiro" target="_blank" rel="noopener">GitHub</a>
+    <span>Engine first · a kit from ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-motor-primeiro" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>
@@ -637,7 +636,7 @@ var T={temaClaro:'Light theme',temaEscuro:'Dark theme',copiado:'Copied',avisoCop
   var W=372,H=300;
   function cor(n){ return getComputedStyle(document.body).getPropertyValue(n).trim(); }
   function cores(){ var l=document.body.classList.contains('light');
-    return {txt:cor('--txt'),mut:cor('--mut'),card:cor('--card'),line:cor('--line'),g:l?['#0E6B55','#a16207','#A83426']:['#73d9bf','#FACC15','#ff6b5e']}; }
+    return {txt:cor('--txt'),mut:cor('--mut'),card:cor('--card'),line:cor('--line'),g:l?['#0E6B55','#6C67BD','#A83426']:['#73d9bf','#6C67BD','#ff6b5e']}; }
   function txt(c,s,x,y,f,k,a){ c.font=f; c.fillStyle=k; c.textAlign=a||'left'; c.fillText(s,x,y); }
   function cx(c,x,y,w,h,k,b){ c.beginPath(); c.roundRect(x,y,w,h,9); c.fillStyle=k; c.fill(); c.strokeStyle=b; c.lineWidth=1.2; c.stroke(); }
   function suave(x){ x=Math.max(0,Math.min(1,x)); return x*x*(3-2*x); }

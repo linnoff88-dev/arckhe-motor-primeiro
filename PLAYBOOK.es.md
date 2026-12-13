@@ -1,6 +1,6 @@
 # PLAYBOOK: Primero el motor, de la carpeta vacía al panel de prueba
 
-Guía (qué es y por qué importa): https://inematds.github.io/motor-primeiro/guia/es/ · Kit listo: https://github.com/inematds/motor-primeiro
+Guía (qué es y por qué importa): https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/es/ · Kit listo: https://github.com/linnoff88-dev/arckhe-motor-primeiro
 
 ## 1. Lo que vas a construir
 
@@ -57,7 +57,7 @@ Crea solo el motor de [una cola de pedidos de mi tienda] en un archivo motor.js,
 O copia los archivos del kit:
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/motor.js"
 curl -fsSLO "$BASE/teste.js"
 curl -fsSLO "$BASE/exemplo.csv"
@@ -98,7 +98,7 @@ El motor en motor.js está listo y probado. No cambies ese archivo. Crea un visu
 O copia los archivos del kit:
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/visual.js"
 curl -fsSLO "$BASE/index.html"
 ```

@@ -1,6 +1,6 @@
 # PLAYBOOK: Motor primeiro, da pasta vazia ao painel com teste
 
-Guia (o que é e por que importa): https://inematds.github.io/motor-primeiro/guia/ · Kit pronto: https://github.com/inematds/motor-primeiro
+Guia (o que é e por que importa): https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/ · Kit pronto: https://github.com/linnoff88-dev/arckhe-motor-primeiro
 
 ## 1. O que você vai construir
 
@@ -57,7 +57,7 @@ Crie só o motor de [uma fila de pedidos da minha loja], em um arquivo motor.js 
 Ou copie os arquivos do kit:
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/motor.js"
 curl -fsSLO "$BASE/teste.js"
 curl -fsSLO "$BASE/exemplo.csv"
@@ -98,7 +98,7 @@ O motor em motor.js está pronto e testado. Não altere esse arquivo. Crie um vi
 Ou copie os arquivos do kit:
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/visual.js"
 curl -fsSLO "$BASE/index.html"
 ```

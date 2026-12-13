@@ -1,6 +1,6 @@
 # Primero el motor
 
-[![Primero el motor: La IA cambia solo la pantalla.](guia/assets/banner-es.jpg)](https://inematds.github.io/motor-primeiro/guia/es/)
+[![Primero el motor: La IA cambia solo la pantalla.](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@
 
 ## 📖 Guía de uso
 
-Guía completa, sin detalles técnicos: **https://inematds.github.io/motor-primeiro/guia/es/**
+Guía completa, sin detalles técnicos: **https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/es/**
 
-- Panel de prueba en el navegador: https://inematds.github.io/motor-primeiro/kit/
+- Panel de prueba en el navegador: https://linnoff88-dev.github.io/arckhe-motor-primeiro/kit/
 - Los tres pedidos: [kit/PEDIDOS.md](kit/PEDIDOS.md) (en portugués)
 - Construye desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
@@ -21,7 +21,7 @@ Guía completa, sin detalles técnicos: **https://inematds.github.io/motor-prime
 Crea una carpeta vacía, abre Claude Code o Codex en esa carpeta y pega lo siguiente:
 
 ```text
-Lee el repositorio https://github.com/inematds/motor-primeiro (el README, el PLAYBOOK.md y kit/PEDIDOS.md). Explícame en palabras sencillas el método «Primero el motor». La idea es hacer el motor primero y el visual después. No crees nada hasta que te diga que sí.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-motor-primeiro (el README, el PLAYBOOK.md y kit/PEDIDOS.md). Explícame en palabras sencillas el método «Primero el motor». La idea es hacer el motor primero y el visual después. No crees nada hasta que te diga que sí.
 
 Luego hazme una pregunta a la vez. Pregúntame qué quiero seguir (pedidos, tareas o una cola), cuáles son los estados y qué reglas se deben cumplir siempre.
 
@@ -43,7 +43,7 @@ El orden de trabajo viene del [video en el que Wes Roth](https://www.youtube.com
 - La escena de la nave portadrones tomó de 10 a 15 minutos y mostró 100 mil drones en pantalla. Los drones no se controlan uno por uno.
 - El motor y parte de los elementos visuales ya existían. El juego es un prototipo.
 
-El código de este kit es de INEMA. No usamos código ni imágenes de su juego.
+El código de este kit es de ARCKHÉ AI. No usamos código ni imágenes de su juego.
 
 ## Qué no hace el kit
 
@@ -64,7 +64,7 @@ El código de este kit es de INEMA. No usamos código ni imágenes de su juego.
 ### Descargar, probar y abrir
 
 ```bash
-git clone https://github.com/inematds/motor-primeiro.git
+git clone https://github.com/linnoff88-dev/arckhe-motor-primeiro.git
 cd motor-primeiro
 node kit/teste.js
 ```
@@ -116,12 +116,12 @@ Quién lo hace: 🧠 tú en una sesión con la IA · ⚙️ script · 🤖 `clau
 
 | # | Paso | Comando | Quién |
 |---|---|---|---|
-| 1 | Ver cómo funciona la idea | abrir https://inematds.github.io/motor-primeiro/kit/ | 🧠 |
-| 2 | Descargar el kit | `git clone https://github.com/inematds/motor-primeiro.git` | ⚙️ |
+| 1 | Ver cómo funciona la idea | abrir https://linnoff88-dev.github.io/arckhe-motor-primeiro/kit/ | 🧠 |
+| 2 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-motor-primeiro.git` | ⚙️ |
 | 3 | Comprobar el motor | `node kit/teste.js` | ⚙️ |
 | 4 | Pedir tu motor con tus propias reglas | pedido 1 de `kit/PEDIDOS.md` | 🧠 |
 | 5 | Pedir el visual sin tocar el motor | pedido 2 de `kit/PEDIDOS.md` | 🧠 |
 | 6 | (opcional) Mejorar el visual con un plazo | pedido 3 de `kit/PEDIDOS.md` | 🧠 |
 | 7 | (mantenimiento) Publicar el cambio | `git push` → GitHub Pages publica `guia/` y `kit/` | ⚙️ |
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe

@@ -1,6 +1,6 @@
 # PLAYBOOK: Engine first, from an empty folder to a test dashboard
 
-Guide (what it is and why it matters): https://inematds.github.io/motor-primeiro/guia/en/ · Ready-to-use kit: https://github.com/inematds/motor-primeiro
+Guide (what it is and why it matters): https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/en/ · Ready-to-use kit: https://github.com/linnoff88-dev/arckhe-motor-primeiro
 
 ## 1. What you will build
 
@@ -57,7 +57,7 @@ Build just the engine for [a queue of orders for my store]. Put it in a file cal
 Or copy the files from the kit.
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/motor.js"
 curl -fsSLO "$BASE/teste.js"
 curl -fsSLO "$BASE/exemplo.csv"
@@ -98,7 +98,7 @@ The engine in motor.js is ready and tested. Do not change this file. Create 3D v
 Or copy the files from the kit.
 
 ```bash
-BASE=https://raw.githubusercontent.com/inematds/motor-primeiro/main/kit
+BASE=https://raw.githubusercontent.com/linnoff88-dev/arckhe-motor-primeiro/main/kit
 curl -fsSLO "$BASE/visual.js"
 curl -fsSLO "$BASE/index.html"
 ```

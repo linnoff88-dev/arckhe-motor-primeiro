@@ -1,6 +1,6 @@
 # Engine first
 
-[![Engine first: AI changes only the screen.](guia/assets/banner-en.jpg)](https://inematds.github.io/motor-primeiro/guia/en/)
+[![Engine first: AI changes only the screen.](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,9 +10,9 @@
 
 ## 📖 User guide
 
-Full guide in plain language: **https://inematds.github.io/motor-primeiro/guia/en/**
+Full guide in plain language: **https://linnoff88-dev.github.io/arckhe-motor-primeiro/guia/en/**
 
-- Test dashboard in your browser: https://inematds.github.io/motor-primeiro/kit/
+- Test dashboard in your browser: https://linnoff88-dev.github.io/arckhe-motor-primeiro/kit/
 - The three prompts: [kit/PEDIDOS.md](kit/PEDIDOS.md) (in Portuguese)
 - Build from scratch: [PLAYBOOK.en.md](PLAYBOOK.en.md)
 
@@ -21,7 +21,7 @@ Full guide in plain language: **https://inematds.github.io/motor-primeiro/guia/e
 Create an empty folder. Open Claude Code or Codex in that folder and paste this prompt:
 
 ```text
-Read the repository at https://github.com/inematds/motor-primeiro (the README, PLAYBOOK.md, and kit/PEDIDOS.md). Explain the Engine first method in simple words. It means building the engine first and adding the visuals later. Wait for my approval before creating anything.
+Read the repository at https://github.com/linnoff88-dev/arckhe-motor-primeiro (the README, PLAYBOOK.md, and kit/PEDIDOS.md). Explain the Engine first method in simple words. It means building the engine first and adding the visuals later. Wait for my approval before creating anything.
 
 Then ask me one question at a time. What do I want to track (orders, tasks, or a queue)? What are the possible statuses? Which rules must always be followed?
 
@@ -43,7 +43,7 @@ The order of steps comes from [Wes Roth’s video](https://www.youtube.com/watch
 - The drone carrier scene took 10 to 15 minutes and put 100,000 drones on the screen. The drones aren’t controlled one by one.
 - The engine and some of the visuals already existed. The game is a prototype.
 
-INEMA wrote the code for this kit. We didn’t use any code or images from his game.
+ARCKHÉ AI wrote the code for this kit. We didn’t use any code or images from his game.
 
 ## What the kit doesn’t do
 
@@ -64,7 +64,7 @@ INEMA wrote the code for this kit. We didn’t use any code or images from his g
 ### Download, test, and open
 
 ```bash
-git clone https://github.com/inematds/motor-primeiro.git
+git clone https://github.com/linnoff88-dev/arckhe-motor-primeiro.git
 cd motor-primeiro
 node kit/teste.js
 ```
@@ -116,12 +116,12 @@ Who does it? 🧠 You in a session with AI · ⚙️ Script · 🤖 `claude -p` 
 
 | # | Step | Command | Who |
 |---|---|---|---|
-| 1 | See the idea in action | open https://inematds.github.io/motor-primeiro/kit/ | 🧠 |
-| 2 | Download the kit | `git clone https://github.com/inematds/motor-primeiro.git` | ⚙️ |
+| 1 | See the idea in action | open https://linnoff88-dev.github.io/arckhe-motor-primeiro/kit/ | 🧠 |
+| 2 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-motor-primeiro.git` | ⚙️ |
 | 3 | Check the engine | `node kit/teste.js` | ⚙️ |
 | 4 | Ask AI to build your engine with your rules | prompt 1 in `kit/PEDIDOS.md` | 🧠 |
 | 5 | Ask AI to create the visuals and keep the engine unchanged | prompt 2 in `kit/PEDIDOS.md` | 🧠 |
 | 6 | (Optional) Improve the visuals within a time limit | prompt 3 in `kit/PEDIDOS.md` | 🧠 |
 | 7 | (Maintenance) Publish a change | `git push` → GitHub Pages publishes `guia/` and `kit/` | ⚙️ |
 
-**INEMA.CLUB** · https://inema.club
+**ARCKHÉ AI** · https://arckhe
